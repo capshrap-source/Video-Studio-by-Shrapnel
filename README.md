@@ -1,4 +1,4 @@
-Last Updated on 28/11/2026 download new version  check the time and date on exe make sure you got the new version as I have updated a few times 
+Updated on 29/11/2026 new edit tools added in download new version  check the time and date on exe make sure you got the new version as I have updated a few times 
 # Video Studio by Shrapnel v2.0
 
 **FREE Windows Video Editor & Screen Recorder**
