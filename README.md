@@ -29,8 +29,10 @@ Video Studio is a standalone Windows application, not a SCUM game modification.
 Enjoy creating your videos!
 
 — Captain Shrapnel
-<img width="1918" height="1029" alt="Screenshot 2026-11-28 212622" src="https://github.com/user-attachments/assets/b55e3587-9553-4e35-bd66-855ae214c8bb" />
-<img width="1917" height="1037" alt="Screenshot 2026-11-28 212635" src="https://github.com/user-attachments/assets/f5842ca5-8758-4692-82c2-776d7a128783" />
+<img width="1916" height="1037" alt="Screenshot 2026-11-29 124807" src="https://github.com/user-attachments/assets/5fd6aa2a-08cf-4862-a0e8-af5d5844d2ea" />
+<img width="1919" height="1039" alt="Screenshot 2026-11-29 124819" src="https://github.com/user-attachments/assets/cda53261-3658-49f4-8de9-d3febab001a1" />
+
+
 
 
 
