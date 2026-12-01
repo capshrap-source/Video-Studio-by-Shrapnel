@@ -1,6 +1,6 @@
-Updated on 01/12/2026  v2.1 new edit tools added in download new version  check the time and date on exe make sure you got the new version as I have updated a few times 
+Updated on 01/12/2026  v2.2 renamed Media Forge + new edit tools added in download new version check the time and date on exe make sure you got the new version as I have updated a few times 
+this is info on old version below click Releases on the right 
 # Video Studio by Shrapnel v2.0
-
 **FREE Windows Video Editor & Screen Recorder**
 
 Created by Captain Shrapnel.
