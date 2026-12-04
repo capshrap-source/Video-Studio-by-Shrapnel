@@ -1,36 +1,79 @@
-Turns out there is editors named video studio and media forge so im going with Shrapnel Media Suite Updated on 01/12/2026 new edit tools added in download new version check the time and date on exe make sure you got the new version as I have updated a few times 
-this is info on old version below click Releases on the right 
-# Video Studio by Shrapnel v2.0
-**FREE Windows Video Editor & Screen Recorder**
+Turns out there is editors named video studio and media forge so im going with Shrapnel Media Suite   
+# 🚀 Shrapnels Media Suite V1.1                    update on 04/12/2026
+A major update introducing a redesigned Mini Player & Recorder, high-performance gameplay recording, integrated webcam overlays and an improved user experience.
 
-Created by Captain Shrapnel.
+## 🎮 High-Performance Gameplay Recording
 
-Record your gameplay, edit videos, add overlays and effects, and export your creations to MP4.
+- GPU-accelerated desktop capture.
+- NVIDIA NVENC hardware encoding.
+- Adaptive high-refresh-rate recording up to 240 FPS.
+- Genuine variable frame rate recording without forced frame duplication.
+- Improved multi-monitor detection.
+- High-quality gameplay recording with minimal gameplay disruption.
+- Improved microphone and video synchronisation.
 
-### Features
-- Screen recording
-- Video editing and MP4 exporting
-- NVIDIA, AMD and Intel hardware encoding support
-- Picture editing
-- Text, picture and video overlays
-- Video filters and effects
-- Custom templates
+## 📷 NEW — Integrated Webcam Overlay
 
-### Installation
-1. Download the Windows Setup EXE attached below.
-2. Run the installer.
-3. Follow the installation instructions.
-4. Launch Video Studio by Shrapnel.
+- Independent webcam capture.
+- Movable and resizable webcam overlays.
+- Simple webcam controls within the recording settings.
+- Mirror webcam and optional overlay border.
+- Webcam remains hidden from your gameplay screen while appearing in the final recording.
+- Dedicated microphone support without unwanted webcam audio.
+- Automatic webcam composition after recording.
 
-**100% FREE TO USE!**
+## 🎨 Redesigned Cyber UI
 
-Video Studio is a standalone Windows application, not a SCUM game modification.
+- New Mini Player & Recorder logo and application icon.
+- Modern dark interface with cyan accents.
+- Redesigned recording and playback controls.
+- Improved recording timer.
+- Enhanced audio spectrum display.
+- Improved spacing and interface layout.
+- Finalisation progress bar showing recording processing progress.
 
-Enjoy creating your videos!
+## ⚙️ Additional Improvements
 
+- Hidden developer settings panel, accessible using Ctrl+Shift+2.
+- Improved recording diagnostics and error handling.
+- Diagnostics stored away from the desktop.
+- Improved recording stability.
+- Updated Windows installer and application version information.
+- Existing Media Suite video editing functionality retained.
+
+## 📊 Performance Testing
+
+Tested on an NVIDIA GeForce RTX 3060 12GB with 32GB RAM and a 240Hz monitor.
+
+Gameplay recording tests achieved:
+
+- Approximately 140 FPS average without webcam.
+- Approximately 128 FPS average with integrated webcam.
+- Recording rates exceeding 160 FPS during some gameplay sections.
+
+Actual performance depends on hardware, game complexity, display refresh rate and recording settings.
+
+## 📥 Installation
+
+1. Download the V1.1 Windows installer below.
+2. Run the installer and follow the on-screen instructions.
+3. Launch Shrapnels Media Suite or the Mini Player & Recorder.
+
+## 📝 Important Notes
+
+Webcam-enabled recordings require an additional processing stage after recording stops. A progress bar displays the finalisation progress.
+
+Please allow processing to finish before closing the application.
+
+## ❤️ Thank You
+<img width="1601" height="980" alt="Screenshot 2026-12-04 151653" src="https://github.com/user-attachments/assets/4a0b3ebc-64e1-4255-8687-358c7ef1c143" />
+<img width="1917" height="1029" alt="Screenshot 2026-12-04 151952" src="https://github.com/user-attachments/assets/c7aefb8d-66d0-43d9-afe9-02e51ddd9d0b" />
+
+Thank you to everyone supporting Shrapnels Media Suite.
+Built for gamers, content creators and video enthusiasts who want powerful recording and editing tools in one application.
+**Enjoy recording, creating and editing!**
 — Captain Shrapnel
-<img width="1916" height="1037" alt="Screenshot 2026-11-29 124807" src="https://github.com/user-attachments/assets/5fd6aa2a-08cf-4862-a0e8-af5d5844d2ea" />
-<img width="1919" height="1039" alt="Screenshot 2026-11-29 124819" src="https://github.com/user-attachments/assets/cda53261-3658-49f4-8de9-d3febab001a1" />
+
 
 
 
