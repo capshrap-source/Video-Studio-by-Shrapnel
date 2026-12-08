@@ -1,12 +1,34 @@
-Turns out there is editors named video studio and media forge so im going with Shrapnel Media Suite   
-# 🚀 Shrapnels Media Suite V1.1                    update on 04/12/2026
-A major update introducing a redesigned Mini Player & Recorder, high-performance gameplay recording, integrated webcam overlays and an improved user experience.
+# 🚀 Media Suite V1.3
+
+Developed by Cap Shrapnel.
+
+Version 1.3 introduces a redesigned Mini Player & Recorder, New logo plus integrated video library and an improved playback layout, featuring a refreshed mini player recorder.
+
+## ✨ What's New
+
+### 🎬 Mini Player & Recorder
+
+- Redesigned neon cyan buttons and controls.
+- Larger video playback preview.
+- Compact two-row playback control layout.
+- Improved use of available screen space.
+- Repositioned audio spectrum visualiser.
+- Dedicated fullscreen control.
+
+### 📂 Integrated Video Library
+
+- Open an entire folder of videos.
+- Browse videos using thumbnail previews.
+- Click a video to load it into the player.
+- Scroll horizontally through your media collection.
+- Refresh the library when new videos are added.
+- Collapse the library for additional playback space.
 
 ## 🎮 High-Performance Gameplay Recording
 
 - GPU-accelerated desktop capture.
 - NVIDIA NVENC hardware encoding.
-- Adaptive high-refresh-rate recording up to 240 FPS.
+- Adaptive high-refresh-rate recording 60fps up to 120FPs. FYI hold Ctrl shift 2 that will open dev setting for max 240fps record.
 - Genuine variable frame rate recording without forced frame duplication.
 - Improved multi-monitor detection.
 - High-quality gameplay recording with minimal gameplay disruption.
@@ -55,27 +77,17 @@ Actual performance depends on hardware, game complexity, display refresh rate an
 
 ## 📥 Installation
 
-1. Download the V1.1 Windows installer below.
+1. Download the V1.3 Windows installer below.
 2. Run the installer and follow the on-screen instructions.
 3. Launch Shrapnels Media Suite or the Mini Player & Recorder.
+<img width="1919" height="1031" alt="Screenshot 2026-12-08 173026" src="https://github.com/user-attachments/assets/75c0199f-04a6-49cd-be98-be388cdcbde7" />
+<img width="1601" height="977" alt="Screenshot 2026-12-08 173036" src="https://github.com/user-attachments/assets/77b86eaa-77ed-4e58-880d-6f7af432a444" />
+<img width="1602" height="980" alt="Screenshot 2026-12-08 173042" src="https://github.com/user-attachments/assets/5ad88ee6-5d83-43f7-a584-a7c91de03ac1" />
 
 ## 📝 Important Notes
 
 Webcam-enabled recordings require an additional processing stage after recording stops. A progress bar displays the finalisation progress.
-
 Please allow processing to finish before closing the application.
-
-## ❤️ Thank You
-<img width="1601" height="980" alt="Screenshot 2026-12-04 151653" src="https://github.com/user-attachments/assets/4a0b3ebc-64e1-4255-8687-358c7ef1c143" />
-<img width="1917" height="1029" alt="Screenshot 2026-12-04 151952" src="https://github.com/user-attachments/assets/c7aefb8d-66d0-43d9-afe9-02e51ddd9d0b" />
-
-Thank you to everyone supporting Shrapnels Media Suite.
-Built for gamers, content creators and video enthusiasts who want powerful recording and editing tools in one application.
-**Enjoy recording, creating and editing!**
-— Captain Shrapnel
-
-
-
 
 
 
